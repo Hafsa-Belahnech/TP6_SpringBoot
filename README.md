@@ -1,7 +1,7 @@
 # Spring Boot & Thymeleaf
 
 # Objectifs :
- 
+    
 - Architecture MVC : Couches distinctes (Entité, Repository, Contrôleur, Vue)  
 - CRUD Complet : Créer, Lire, Mettre à jour et Supprimer des données dans une base  
 - Spring Data JPA : Manipuler la base de données sans écrire de SQL (via le UserRepository)  
