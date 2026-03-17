@@ -30,9 +30,13 @@
 
 <img width="1600" height="677" alt="image" src="https://github.com/user-attachments/assets/d63ca76b-4ce0-437f-bbba-085ec6c1fd0f" />
 
-# 2.Interface et Démonstration 
+# 2. Interface et Démonstration 
 - Sans design 
 
 https://github.com/user-attachments/assets/ca6f9af8-0cbe-48ec-874a-bda2d2876abc
+
+# 3. Base de données dans phpMyAdmin 
+<img width="1577" height="497" alt="image" src="https://github.com/user-attachments/assets/f75bee51-1b78-4e87-966a-641dd948e7ba" />
+<img width="1733" height="613" alt="image" src="https://github.com/user-attachments/assets/90b76929-bfbe-428f-87ea-9c133ae5c923" />
 
  
