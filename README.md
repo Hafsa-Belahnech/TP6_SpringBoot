@@ -19,7 +19,8 @@
 - Thymeleaf
 - MySQL Driver
 - Hibernate Validator
-- Spring Boot DevTools 
+- Spring Boot DevTools
+- Antigravity (design)
 
 
 # Captures d'écran
@@ -34,6 +35,15 @@
 - Sans design 
 
 https://github.com/user-attachments/assets/ca6f9af8-0cbe-48ec-874a-bda2d2876abc
+
+- Avec design
+
+
+
+https://github.com/user-attachments/assets/e62b3128-cc5a-498d-90a7-9fbe9901097f
+
+
+
 
 # 3. Base de données dans phpMyAdmin 
 <img width="1577" height="497" alt="image" src="https://github.com/user-attachments/assets/f75bee51-1b78-4e87-966a-641dd948e7ba" />
