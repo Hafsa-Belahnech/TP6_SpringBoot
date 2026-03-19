@@ -1,6 +1,6 @@
 package com.example.demo.controllers;
 
-import com.example.demo.entiry.User;
+import com.example.demo.entity.User;
 import com.example.demo.repository.UserRepository;
 import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;

@@ -1,1 +1,42 @@
-<div th:switch="${users}"> <h2 th:case="null">No users yet!</h2> <div th:case="*"> <h2>Users</h2> <thead> </thead> <table><tbody><tr><th>Name</th><th>Email</th><th>Edit</th><th>Delete</th></tr></tbody><tbody><tr th:each="user : ${users}"><td th:text="${user.name}"></td><td th:text="${user.email}"></td><td><a th:href="@{/edit/{id}(id=${user.id})}">Edit</a></td><td><a th:href="@{/delete/{id}(id=${user.id})}">Delete</a></td></tr></tbody></table> </div> <p><a href="/signup">Ajoutez un nouveau utilisateur </a> </p></div>
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <div th:switch="${users}">
+            <div th:case="null" class="empty-state">
+                <h2>No users yet!</h2>
+            </div>
+            <div th:case="*">
+                <h2>Users Directory</h2>
+                <table>
+                    <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th style="width: 120px; text-align: center;">Edit</th>
+                        <th style="width: 120px; text-align: center;">Delete</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="user : ${users}">
+                        <td th:text="${user.name}"></td>
+                        <td th:text="${user.email}"></td>
+                        <td style="text-align: center;"><a th:href="@{/edit/{id}(id=${user.id})}">Edit</a></td>
+                        <td style="text-align: center;"><a th:href="@{/delete/{id}(id=${user.id})}">Delete</a></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="text-align: center; margin-top: 1rem;">
+                <a href="/signup" class="action-btn">Add a new user</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
